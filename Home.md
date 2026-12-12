@@ -26,7 +26,7 @@
 | 앱 | Kotlin, Jetpack Compose, Material 3 |
 | 서버 | Python 3.12, FastAPI, SQLAlchemy |
 | DB | PostgreSQL 16 |
-| AI | Google Gemini (gemini-3.5-flash-lite) |
+| AI | OpenAI GPT-6 Luna |
 | 인프라 | Azure VM, Docker Compose, Caddy (HTTPS) |
 
 ## 빠른 링크
